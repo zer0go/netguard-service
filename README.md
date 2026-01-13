@@ -1,1 +1,1 @@
-# example
+# netguard-service
